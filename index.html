@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Te amo 🌷</title>
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#0f1724;
+      --accent:#ff6b9b;
+      --text:#fff;
+      --muted:#cbd5e1;
+    }
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;}
+    body{
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(255,107,155,0.06), transparent),
+                  radial-gradient(800px 400px at 90% 90%, rgba(99,102,241,0.04), transparent),
+                  var(--bg);
+      display:flex;align-items:center;justify-content:center;color:var(--text);
+    }
+    .card{
+      width:92%;
+      max-width:900px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:18px;
+      box-shadow: 0 10px 40px rgba(2,6,23,0.7);
+      padding:36px;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+    }
+    h1{
+      margin:0;
+      font-size:54px;
+      letter-spacing:1px;
+      text-shadow: 0 6px 30px rgba(0,0,0,0.6), 0 0 12px rgba(255,107,155,0.06);
+    }
+    p.lead{color:var(--muted); margin-top:10px; font-size:18px}
+    .tulips{
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      margin:26px 0 12px;
+      transform-origin:center;
+    }
+    .tulip{
+      width:70px;height:140px;
+      display:inline-block;
+      transform-origin: center bottom;
+      animation: sway 3.6s ease-in-out infinite;
+    }
+    .tulip:nth-child(2){animation-duration:3.2s; transform: translateY(6px);}
+    .tulip:nth-child(3){animation-duration:4s; transform: translateY(-4px);}
+    @keyframes sway{
+      0%{ transform: translateY(0) rotate(0deg) }
+      25%{ transform: translateY(-6px) rotate(-4deg) }
+      50%{ transform: translateY(0) rotate(0deg) }
+      75%{ transform: translateY(-6px) rotate(4deg) }
+      100%{ transform: translateY(0) rotate(0deg) }
+    }
+    .controls{
+      display:flex;
+      gap:12px;
+      justify-content:center;
+      margin-top:18px;
+    }
+    .btn{
+      background:linear-gradient(90deg,var(--accent),#8b5cf6);
+      border:none;color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;
+      cursor:pointer;box-shadow:0 8px 30px rgba(139,92,246,0.16);
+    }
+    .btn.secondary{
+      background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);
+    }
+    /* small note */
+    .note{font-size:13px;color:var(--muted);margin-top:14px}
+    /* responsive */
+    @media (max-width:520px){
+      h1{font-size:34px}
+      .tulip{width:56px;height:112px}
+    }
+
+    /* simple footer hearts */
+    .hearts{position:absolute;right:16px;bottom:16px;font-size:14px;color:rgba(255,255,255,0.06)}
+  </style>
+</head>
+<body>
+  <div class="card" role="main">
+    <div class="hearts">❤︎ ❤︎ ❤︎</div>
+
+    <h1>Te amo</h1>
+    <p class="lead">Eres mi todo — esto es para ti.</p>
+
+    <div class="tulips" aria-hidden="true">
+      <!-- Tulip SVG (repetido 3 veces) -->
+      <svg class="tulip" viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+        <!-- stem -->
+        <rect x="48" y="80" width="4" height="110" rx="2" fill="#2c6b3f"/>
+        <!-- leaves -->
+        <path d="M50 110 C30 110 22 140 40 150 C36 132 54 120 50 110Z" fill="#2c6b3f"/>
+        <path d="M52 125 C72 120 80 150 60 160 C64 142 46 130 52 125Z" fill="#2c6b3f"/>
+        <!-- flower -->
+        <g transform="translate(0,-8)">
+          <path d="M50 16 C28 12 18 36 26 54 C10 48 6 78 36 86 C36 86 30 88 28 98 C48 90 52 90 72 98 C70 88 64 86 64 86 C94 78 90 48 74 54 C82 36 72 12 50 16Z" fill="#ff6b9b"/>
+          <ellipse cx="50" cy="46" rx="10" ry="6" fill="#ffadc1" opacity="0.85"/>
+        </g>
+      </svg>
+
+      <svg class="tulip" viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+        <rect x="48" y="80" width="4" height="110" rx="2" fill="#2c6b3f"/>
+        <path d="M50 110 C30 110 22 140 40 150 C36 132 54 120 50 110Z" fill="#2c6b3f"/>
+        <path d="M52 125 C72 120 80 150 60 160 C64 142 46 130 52 125Z" fill="#2c6b3f"/>
+        <g transform="translate(0,-8)">
+          <path d="M50 16 C28 12 18 36 26 54 C10 48 6 78 36 86 C36 86 30 88 28 98 C48 90 52 90 72 98 C70 88 64 86 64 86 C94 78 90 48 74 54 C82 36 72 12 50 16Z" fill="#ffd36e"/>
+          <ellipse cx="50" cy="46" rx="10" ry="6" fill="#ffe9a8" opacity="0.85"/>
+        </g>
+      </svg>
+
+      <svg class="tulip" viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+        <rect x="48" y="80" width="4" height="110" rx="2" fill="#2c6b3f"/>
+        <path d="M50 110 C30 110 22 140 40 150 C36 132 54 120 50 110Z" fill="#2c6b3f"/>
+        <path d="M52 125 C72 120 80 150 60 160 C64 142 46 130 52 125Z" fill="#2c6b3f"/>
+        <g transform="translate(0,-8)">
+          <path d="M50 16 C28 12 18 36 26 54 C10 48 6 78 36 86 C36 86 30 88 28 98 C48 90 52 90 72 98 C70 88 64 86 64 86 C94 78 90 48 74 54 C82 36 72 12 50 16Z" fill="#9b6bff"/>
+          <ellipse cx="50" cy="46" rx="10" ry="6" fill="#d8c7ff" opacity="0.85"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="controls">
+      <button id="playBtn" class="btn" aria-controls="player">Reproducir "Locos" ♥</button>
+      <a class="btn secondary" href="mailto:TU_NOVIA@example.com?subject=Te%20amo&body=Te%20amo%20%F0%9F%8C%B7" rel="noopener">Enviar por email</a>
+    </div>
+
+    <p class="note">Pulsa "Reproducir" y la canción se abrirá dentro de la página. Si prefieres, cambia el enlace de YouTube por otro vídeo (o por un mp3 que hayas subido).</p>
+
+    <!-- contenedor del iframe (vacío hasta que se pulse play para evitar autoplay bloqueos) -->
+    <div id="player" style="margin-top:18px;display:flex;justify-content:center;"></div>
+  </div>
+
+  <script>
+    // ID del vídeo de YouTube (si quieres otro, cámbialo)
+    const ytId = 'SXcFYnHSG08'; // video de "Locos" - León Larregui (puedes cambiar)
+    const playBtn = document.getElementById('playBtn');
+    const player = document.getElementById('player');
+
+    function createIframe(id){
+      const iframe = document.createElement('iframe');
+      iframe.width = "800";
+      iframe.height = "150";
+      iframe.style.maxWidth = "100%";
+      iframe.allow = "autoplay; encrypted-media; picture-in-picture";
+      // autoplay=1 se activa solo cuando el usuario interactúa (click)
+      iframe.src = `https://www.youtube.com/embed/${id}?rel=0&showinfo=0&autoplay=1&mute=0`;
+      iframe.frameBorder = "0";
+      return iframe;
+    }
+
+    playBtn.addEventListener('click', ()=>{
+      // si ya hay iframe, no crear otro
+      if(player.querySelector('iframe')) return;
+      player.appendChild(createIframe(ytId));
+      playBtn.textContent = 'Reproduciendo — ¡disfruta!';
+      playBtn.disabled = true;
+    });
+  </script>
+</body>
+</html>
